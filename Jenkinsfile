@@ -13,7 +13,7 @@ pipeline {
             steps {
                 git branch: 'main',
                     credentialsId: 'github-creds',
-                    url: 'https://github.com/Dev664/cicdtrubleshooting1'
+                    url: 'https://github.com/Debadarshi96/cicdtrubleshooting1'
             }
         }
 
